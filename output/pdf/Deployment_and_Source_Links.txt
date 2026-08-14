@@ -1,0 +1,22 @@
+Student Name: [INSERT STUDENT NAME]
+Student ID: [INSERT STUDENT ID]
+Project Title: Adels Coding Hub - Subscription-Based Coding Training Management System
+Live Application: [INSERT LIVE APPLICATION URL]
+Admin URL: [INSERT ADMIN URL]
+Test Username: [INSERT PARENT TEST EMAIL]
+Test Password: [INSERT PARENT TEST PASSWORD]
+Admin Username: [INSERT ADMIN EMAIL]
+Admin Password: [INSERT ADMIN TEST PASSWORD]
+Source Code Repository: [INSERT GITHUB REPOSITORY URL]
+
+Verification Date and Time: [INSERT]
+Verified By: [INSERT STUDENT NAME]
+
+Final checks:
+[ ] Live application opens in a private browser window.
+[ ] Parent test credentials work.
+[ ] Admin credentials work and open the admin portal.
+[ ] Course catalogue contains at least one published course with an active offering.
+[ ] MongoDB production reads and writes work.
+[ ] Source repository is accessible to the examiner.
+[ ] No private production secrets are committed to the repository.
